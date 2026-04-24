@@ -1,0 +1,1 @@
+& "C:\Program Files\Git\git-bash.exe" -c "echo Evandus Web ;npm run dev"
